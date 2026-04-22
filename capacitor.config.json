@@ -1,0 +1,10 @@
+{
+  "appId": "com.campuserrands.app",
+  "appName": "campuserrands",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://campus-errands.onrender.com/tasks",
+    "cleartext": true
+  }
+}
